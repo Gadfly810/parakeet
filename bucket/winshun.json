@@ -1,5 +1,5 @@
 {
-    "version": "0.73.0",
+    "version": "0.75.0",
     "description": "Win顺 (WinShun): instant file, folder and content search, clipboard history and screenshot tools | 免费开源的 Windows 快速搜索启动器",
     "homepage": "https://github.com/LingCore/WinShun",
     "license": "MIT",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/LingCore/WinShun/releases/download/v0.73.0/WinShun-0.73.0-x64-portable.zip",
-            "hash": "e57b607d695e9b9ee36737a1a9ddccfaffff5f781b46a43aa3b991be32335023"
+            "url": "https://github.com/LingCore/WinShun/releases/download/v0.75.0/WinShun-0.75.0-x64-portable.zip",
+            "hash": "5e196a06654a71bec37124e8831b5265ffa0f878a211b5d26b80c2f8726ea62b"
         }
     },
     "extract_dir": "WinShun",
