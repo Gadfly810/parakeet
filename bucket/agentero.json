@@ -1,16 +1,16 @@
 {
-    "version": "0.21.0",
+    "version": "0.22.0",
     "description": "Unified research workspace for humans & agents, with PDF Q&A, citations, Vault, and writing.",
     "homepage": "https://agentero.app",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/poco-ai/Agentero/releases/download/v0.21.0/Agentero_0.21.0_x64-setup.exe#/dl.7z",
-            "hash": "18c6b542c2ee8db69336d39ec387727286778f76e79a3343d2f2c1a030417e83"
+            "url": "https://github.com/poco-ai/Agentero/releases/download/v0.22.0/Agentero_0.22.0_x64-setup.exe#/dl.7z",
+            "hash": "28ea64905e2fd4ffbabad160dd016469ca67b4e1a0ffad6157c63bc93b53964a"
         },
         "arm64": {
-            "url": "https://github.com/poco-ai/Agentero/releases/download/v0.21.0/Agentero_0.21.0_arm64-setup.exe#/dl.7z",
-            "hash": "0324ae7252b093102dbf416d7a2d73d3c73d71c260c58a924bad8a6d51821eb1"
+            "url": "https://github.com/poco-ai/Agentero/releases/download/v0.22.0/Agentero_0.22.0_arm64-setup.exe#/dl.7z",
+            "hash": "6566a4f369083e5b4c91cedd2ead361fec3c87550ae6b776af28b11402961c31"
         }
     },
     "bin": [
